@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+  <title id="t">Same degree sequence, tunable clustering</title>
+  <desc id="d">Three graphs with identical node degrees whose wiring has 0, 2 and 4 triangles, giving clustering 0.0, 0.3 and 0.6, above a slider for the target clustering.</desc>
+  <style>
+    .lab{font:600 13px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.08em;fill:#6b7480}
+    .ax{font:14px ui-monospace,'SF Mono',Menlo,monospace;fill:#56606e}
+    .e{stroke:#c3ccd6;stroke-width:1.6}
+    .tri{fill:#c4553a;fill-opacity:.16;stroke:none}
+  </style>
+  <defs>
+    <g id="nodes">
+      <circle cx="0" cy="0" r="7.5" fill="#1b3a6b"/>
+      <circle cx="0" cy="-46" r="4.6" fill="#1b3a6b"/><circle cx="0" cy="46" r="4.6" fill="#1b3a6b"/>
+      <circle cx="39.8" cy="-23" r="5.8" fill="#1b3a6b"/><circle cx="39.8" cy="23" r="5.8" fill="#1b3a6b"/>
+      <circle cx="-39.8" cy="23" r="5.8" fill="#1b3a6b"/><circle cx="-39.8" cy="-23" r="5.8" fill="#1b3a6b"/>
+    </g>
+  </defs>
+  <text class="lab" x="20" y="22">SAME DEGREES · DIFFERENT WIRING</text>
+
+  <!-- A: C = 0 (no triangles) -->
+  <g transform="translate(80 112)">
+    <g class="e">
+      <line x1="0" y1="0" x2="-39.8" y2="-23"/><line x1="0" y1="0" x2="39.8" y2="23"/><line x1="0" y1="0" x2="0" y2="-46"/><line x1="0" y1="0" x2="0" y2="46"/>
+      <line x1="39.8" y1="-23" x2="-39.8" y2="-23"/><line x1="39.8" y1="-23" x2="39.8" y2="23"/><line x1="39.8" y1="-23" x2="0" y2="46"/>
+      <line x1="-39.8" y1="23" x2="39.8" y2="23"/><line x1="-39.8" y1="23" x2="0" y2="-46"/><line x1="-39.8" y1="23" x2="-39.8" y2="-23"/>
+    </g>
+    <use href="#nodes"/>
+  </g>
+  <!-- B: C = 0.3 (2 triangles) -->
+  <g transform="translate(240 112)">
+    <polygon class="tri" points="0,0 -39.8,-23 39.8,-23"/><polygon class="tri" points="0,0 39.8,23 -39.8,23"/>
+    <g class="e">
+      <line x1="0" y1="0" x2="-39.8" y2="-23"/><line x1="0" y1="0" x2="39.8" y2="-23"/><line x1="0" y1="0" x2="39.8" y2="23"/><line x1="0" y1="0" x2="-39.8" y2="23"/>
+      <line x1="-39.8" y1="-23" x2="39.8" y2="-23"/><line x1="-39.8" y1="-23" x2="0" y2="-46"/><line x1="39.8" y1="-23" x2="0" y2="46"/>
+      <line x1="39.8" y1="23" x2="0" y2="-46"/><line x1="39.8" y1="23" x2="-39.8" y2="23"/><line x1="-39.8" y1="23" x2="0" y2="46"/>
+    </g>
+    <use href="#nodes"/>
+  </g>
+  <!-- C: C = 0.6 (4 triangles) -->
+  <g transform="translate(400 112)">
+    <polygon class="tri" points="0,0 -39.8,-23 39.8,-23"/><polygon class="tri" points="0,-46 -39.8,-23 39.8,-23"/>
+    <polygon class="tri" points="0,0 39.8,23 -39.8,23"/><polygon class="tri" points="0,46 39.8,23 -39.8,23"/>
+    <g class="e">
+      <line x1="0" y1="0" x2="-39.8" y2="-23"/><line x1="0" y1="0" x2="39.8" y2="-23"/><line x1="0" y1="0" x2="39.8" y2="23"/><line x1="0" y1="0" x2="-39.8" y2="23"/>
+      <line x1="-39.8" y1="-23" x2="39.8" y2="-23"/><line x1="-39.8" y1="-23" x2="0" y2="-46"/><line x1="39.8" y1="-23" x2="0" y2="-46"/>
+      <line x1="39.8" y1="23" x2="-39.8" y2="23"/><line x1="39.8" y1="23" x2="0" y2="46"/><line x1="-39.8" y1="23" x2="0" y2="46"/>
+    </g>
+    <use href="#nodes"/>
+  </g>
+
+  <text class="ax" x="80" y="190" text-anchor="middle">C = 0.0</text>
+  <text class="ax" x="240" y="190" text-anchor="middle">C = 0.3</text>
+  <text class="ax" x="400" y="190" text-anchor="middle">C = 0.6</text>
+
+  <line x1="40" y1="232" x2="440" y2="232" stroke="#e1dcd1" stroke-width="5" stroke-linecap="round"/>
+  <line x1="40" y1="232" x2="400" y2="232" stroke="#1b3a6b" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <circle cx="80" cy="232" r="2.5" fill="#fff"/><circle cx="240" cy="232" r="2.5" fill="#fff"/>
+  <circle cx="400" cy="232" r="9" fill="#fff" stroke="#1b3a6b" stroke-width="2.5"/>
+  <text class="ax" x="40" y="266">target clustering C*</text>
+  <text class="ax" x="440" y="266" text-anchor="end" fill="#c4553a">degree sequence: exact</text>
+</svg>

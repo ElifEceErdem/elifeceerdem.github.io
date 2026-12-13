@@ -1,0 +1,3 @@
+# Local working files: never publish (contains an under-review manuscript)
+papers/
+.DS_Store

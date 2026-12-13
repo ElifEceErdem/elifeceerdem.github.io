@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+  <title id="t">Network-oriented negative sampling</title>
+  <desc id="d">A user–item bipartite graph. For the highlighted user, items far away in the graph are sampled as informative negatives.</desc>
+  <style>
+    .lab{font:600 13px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.08em;fill:#6b7480}
+    .ax{font:14px ui-monospace,'SF Mono',Menlo,monospace;fill:#6b7480}
+    .e{stroke:#d3d9e0;stroke-width:1.5}
+    .p{stroke:#1b3a6b;stroke-width:2.2}
+    .r{stroke:#c4553a;stroke-width:1.8;stroke-dasharray:5 4;fill:none}
+  </style>
+  <text class="lab" x="96" y="26" text-anchor="middle">USERS</text>
+  <text class="lab" x="384" y="26" text-anchor="middle">ITEMS</text>
+  <g class="e">
+    <line x1="96" y1="70" x2="384" y2="50"/><line x1="96" y1="70" x2="384" y2="85"/>
+    <line x1="96" y1="170" x2="384" y2="120"/><line x1="96" y1="170" x2="384" y2="155"/><line x1="96" y1="170" x2="384" y2="190"/>
+    <line x1="96" y1="220" x2="384" y2="190"/><line x1="96" y1="220" x2="384" y2="225"/><line x1="96" y1="220" x2="384" y2="260"/>
+  </g>
+  <g class="p"><line x1="96" y1="120" x2="384" y2="85"/><line x1="96" y1="120" x2="384" y2="120"/></g>
+  <g class="r"><path d="M96 120 Q 260 180 376 222"/><path d="M96 120 Q 250 210 376 257"/></g>
+
+  <g fill="#8fa3c0"><circle cx="96" cy="70" r="8"/><circle cx="96" cy="170" r="8"/><circle cx="96" cy="220" r="8"/></g>
+  <circle cx="96" cy="120" r="15" fill="#1b3a6b" fill-opacity=".12"/>
+  <circle cx="96" cy="120" r="9" fill="#1b3a6b"/>
+
+  <g fill="#fff" stroke="#8fa3c0" stroke-width="2">
+    <rect x="377" y="43" width="14" height="14" rx="3"/><rect x="377" y="148" width="14" height="14" rx="3"/><rect x="377" y="183" width="14" height="14" rx="3"/>
+  </g>
+  <g fill="#1b3a6b"><rect x="377" y="78" width="14" height="14" rx="3"/><rect x="377" y="113" width="14" height="14" rx="3"/></g>
+  <g fill="#c4553a"><rect x="377" y="218" width="14" height="14" rx="3"/><rect x="377" y="253" width="14" height="14" rx="3"/></g>
+
+  <text class="ax" x="400" y="106">liked</text>
+  <text class="ax" x="400" y="176">near</text>
+  <text class="ax" x="400" y="238" fill="#c4553a">far →</text>
+  <text class="ax" x="400" y="255" fill="#c4553a">negative</text>
+
+  <g transform="translate(20 266)">
+    <line x1="0" y1="-3" x2="22" y2="-3" class="p"/><text class="ax" x="28" y="0">interaction</text>
+    <line x1="0" y1="17" x2="22" y2="17" class="r"/><text class="ax" x="28" y="21">sampled negative</text>
+  </g>
+</svg>

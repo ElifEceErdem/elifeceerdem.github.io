@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="t d">
+  <title id="t">CAFE shifts recommendations from the core to the periphery</title>
+  <desc id="d">Nested coreness shells. Default recommendations (grey) point into the dense core; CAFE's recommendations (coral) connect users in the outer shells.</desc>
+  <style>
+    .lab{font:600 10px ui-monospace,'SF Mono',Menlo,monospace;letter-spacing:.08em;fill:#6b7480}
+    .ax{font:10px ui-monospace,'SF Mono',Menlo,monospace;fill:#6b7480}
+    .e{stroke:#c3ccd6;stroke-width:1.5}
+    .r{stroke:#c4553a;stroke-width:1.8;stroke-dasharray:4 3;fill:none}
+    .g{stroke:#9aa3ae;stroke-width:1.5;stroke-dasharray:4 3;fill:none;opacity:.7}
+  </style>
+  <ellipse cx="240" cy="152" rx="214" ry="126" fill="#1b3a6b" fill-opacity=".035" stroke="#cfd6df" stroke-dasharray="3 4"/>
+  <ellipse cx="240" cy="152" rx="136" ry="82" fill="#1b3a6b" fill-opacity=".05" stroke="#cfd6df" stroke-dasharray="3 4"/>
+  <ellipse cx="240" cy="148" rx="60" ry="38" fill="#1b3a6b" fill-opacity=".09" stroke="#b8c3d1" stroke-dasharray="3 4"/>
+  <text class="lab" x="20" y="22">CORENESS SHELLS</text>
+  <text class="ax" x="240" y="44" text-anchor="middle">periphery</text>
+  <text class="ax" x="240" y="151" text-anchor="middle" fill="#1b3a6b">core</text>
+
+  <g class="e">
+    <line x1="212" y1="146" x2="240" y2="128"/><line x1="240" y1="128" x2="268" y2="148"/><line x1="268" y1="148" x2="240" y2="168"/>
+    <line x1="240" y1="168" x2="212" y2="146"/>
+    <line x1="146" y1="116" x2="212" y2="146"/><line x1="146" y1="116" x2="240" y2="128"/><line x1="168" y1="196" x2="212" y2="146"/>
+    <line x1="168" y1="196" x2="240" y2="168"/><line x1="322" y1="104" x2="240" y2="128"/><line x1="322" y1="104" x2="268" y2="148"/>
+    <line x1="336" y1="186" x2="268" y2="148"/><line x1="336" y1="186" x2="240" y2="168"/><line x1="256" y1="88" x2="240" y2="128"/>
+    <line x1="146" y1="116" x2="62" y2="152"/><line x1="146" y1="116" x2="98" y2="72"/><line x1="168" y1="196" x2="104" y2="232"/>
+    <line x1="322" y1="104" x2="392" y2="66"/><line x1="336" y1="186" x2="414" y2="168"/><line x1="336" y1="186" x2="376" y2="242"/>
+    <line x1="256" y1="88" x2="176" y2="44"/><line x1="168" y1="196" x2="292" y2="258"/>
+  </g>
+  <!-- default recommender: pulls links into the core -->
+  <g class="g"><line x1="104" y1="232" x2="207" y2="151"/><line x1="376" y1="242" x2="244" y2="173"/><line x1="414" y1="168" x2="275" y2="149"/></g>
+  <!-- CAFE: links between peripheral users -->
+  <g class="r"><path d="M62 152 Q 70 200 104 232"/><path d="M176 44 Q 130 48 98 72"/><path d="M392 66 Q 426 110 414 168"/><path d="M292 258 Q 340 262 376 242"/></g>
+
+  <g fill="#1b3a6b">
+    <circle cx="212" cy="146" r="6.5"/><circle cx="240" cy="128" r="6.5"/><circle cx="268" cy="148" r="6.5"/><circle cx="240" cy="168" r="6.5"/>
+  </g>
+  <g fill="#4a6491">
+    <circle cx="146" cy="116" r="5"/><circle cx="168" cy="196" r="5"/><circle cx="322" cy="104" r="5"/><circle cx="336" cy="186" r="5"/><circle cx="256" cy="88" r="5"/>
+  </g>
+  <g fill="#8fa3c0">
+    <circle cx="62" cy="152" r="4.2"/><circle cx="98" cy="72" r="4.2"/><circle cx="104" cy="232" r="4.2"/><circle cx="392" cy="66" r="4.2"/>
+    <circle cx="414" cy="168" r="4.2"/><circle cx="376" cy="242" r="4.2"/><circle cx="176" cy="44" r="4.2"/><circle cx="292" cy="258" r="4.2"/>
+  </g>
+
+  <g transform="translate(20 278)">
+    <line x1="0" y1="-3" x2="22" y2="-3" class="g"/><text class="ax" x="28" y="0">default</text>
+    <line x1="0" y1="11" x2="22" y2="11" class="r"/><text class="ax" x="28" y="14">CAFE</text>
+  </g>
+</svg>
